@@ -1,6 +1,6 @@
-# NSS Multilingual Health Awareness & Disease Information Portal
+# NSS Unit SD-68 — Multilingual Health Awareness & Disease Information Portal
 
-A lightweight, mobile-first, multilingual web portal built for **NSS (National Service Scheme)** social awareness activities. Patients scan **one permanent QR code** printed on paper to access simple, medically verified information about five important diseases in **English**, **हिंदी (Hindi)**, and **मराठी (Marathi)** — with **no login, no app install, and no payment**.
+A lightweight, mobile-first, multilingual web portal built for **NSS Unit SD-68 (National Service Scheme)** social awareness activities. Patients scan **one permanent QR code** printed on paper to open the portal directly in **English** with instant language switching to **हिंदी (Hindi)** and **मराठी (Marathi)** — with **no login, no app install, and no payment**.
 
 ---
 

@@ -55,7 +55,7 @@ export async function downloadQrPdf(url, filename = 'NSS-Health-Portal-A4-Poster
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(12);
-  doc.text('National Service Scheme  |  Community Health Education', 105, 39, { align: 'center' });
+  doc.text('NSS UNIT SD-68  |  National Service Scheme', 105, 39, { align: 'center' });
   doc.setFontSize(10);
   doc.text('Free  •  No Login Required  •  English  |  Hindi  |  Marathi', 105, 46, { align: 'center' });
 
@@ -116,7 +116,7 @@ export async function downloadQrPdf(url, filename = 'NSS-Health-Portal-A4-Poster
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(8.8);
   doc.text(
-    'Educational information only — not a substitute for professional medical advice, diagnosis, or treatment.',
+    'NSS Unit SD-68  •  Educational information only — not a substitute for professional medical advice.',
     105,
     266,
     { align: 'center' }

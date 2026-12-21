@@ -7,7 +7,6 @@ import { Footer } from './components/Footer';
 import { OfflineIndicator } from './components/OfflineIndicator';
 import { ScrollToTop } from './components/ScrollToTop';
 import { ErrorBoundary } from './components/ErrorBoundary';
-import LanguageSelection from './pages/LanguageSelection';
 import DiseaseSelection from './pages/DiseaseSelection';
 import DiseaseDetails from './pages/DiseaseDetails';
 import NotFound from './pages/NotFound';
@@ -37,7 +36,7 @@ function AppShell() {
       <div className="flex-1">
         <Suspense fallback={<LoadingFallback />}>
           <Routes>
-            <Route path="/" element={<LanguageSelection />} />
+            <Route path="/" element={<DiseaseSelection />} />
             <Route path="/diseases" element={<DiseaseSelection />} />
             <Route path="/disease/:slug" element={<DiseaseDetails />} />
             <Route path="/qr" element={<QRDownload />} />

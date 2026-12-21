@@ -32,7 +32,7 @@ export function Footer() {
         </div>
 
         <p className="mt-6 border-t border-[#e8eff6] pt-4 text-xs text-[#64788d]">
-          © {new Date().getFullYear()} {t.siteTitle}. {t.freeAccessNote}
+          © {new Date().getFullYear()} {t.siteTitle} — {t.nssUnitLabel}.
         </p>
       </div>
     </footer>

@@ -16,7 +16,7 @@ export function LanguageSwitcher({ compact = false }) {
       aria-label={t.switchLanguage}
     >
       {!compact && (
-        <Languages className="ml-1.5 h-4 w-4 text-[#0b5ea8]" aria-hidden="true" />
+        <Languages className="ml-1.5 h-4 w-4 text-[#0b5ea8] shrink-0" aria-hidden="true" />
       )}
       {SUPPORTED_LANGUAGES.map((lang) => {
         const active = language === lang.code;
@@ -26,13 +26,15 @@ export function LanguageSwitcher({ compact = false }) {
             type="button"
             onClick={() => setLanguage(lang.code)}
             aria-pressed={active}
-            className={`min-h-[38px] rounded-lg px-2.5 py-1.5 font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+            className={`min-h-[38px] rounded-lg font-semibold transition-colors cursor-pointer whitespace-nowrap ${
+              compact ? 'px-2 py-1 text-xs sm:px-3 sm:py-1.5 sm:text-sm' : 'px-3 py-1.5 text-sm sm:text-base'
+            } ${
               active
                 ? 'bg-[#0b5ea8] text-white shadow-xs'
                 : 'text-[#28425e] hover:bg-[#e8f2fc] hover:text-[#0b5ea8]'
             }`}
           >
-            {lang.code === 'en' ? 'EN' : lang.nativeLabel}
+            {compact && lang.code === 'en' ? 'EN' : lang.nativeLabel}
           </button>
         );
       })}

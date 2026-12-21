@@ -1,4 +1,4 @@
-import { Link, useLocation } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { useLanguage } from '../context/LanguageContext';
 import { uiTranslations } from '../data/translations/ui';
 import { LanguageSwitcher } from './LanguageSwitcher';
@@ -6,8 +6,6 @@ import { LanguageSwitcher } from './LanguageSwitcher';
 export function Header() {
   const { language } = useLanguage();
   const t = uiTranslations[language];
-  const location = useLocation();
-  const isHome = location.pathname === '/';
 
   return (
     <header className="no-print sticky top-0 z-40 border-b border-[#d9e4ef] bg-white/95 backdrop-blur-xs">
@@ -33,17 +31,15 @@ export function Header() {
             <span className="block truncate text-sm font-bold leading-tight text-[#084a85] sm:text-lg">
               {t.siteTitle}
             </span>
-            <span className="hidden truncate text-xs text-[#4b6077] sm:block">
+            <span className="block truncate text-[11px] font-medium text-[#4b6077] sm:text-xs">
               {t.siteSubtitle}
             </span>
           </div>
         </Link>
 
-        {!isHome && (
-          <div className="shrink-0">
-            <LanguageSwitcher compact />
-          </div>
-        )}
+        <div className="shrink-0">
+          <LanguageSwitcher compact />
+        </div>
       </div>
     </header>
   );

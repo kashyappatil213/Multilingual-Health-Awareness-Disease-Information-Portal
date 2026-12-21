@@ -1,7 +1,8 @@
 export const uiTranslations = {
   en: {
     siteTitle: 'NSS Health Awareness Portal',
-    siteSubtitle: 'National Service Scheme • Community Health Education',
+    siteSubtitle: 'NSS Unit SD-68 • Community Health Education',
+    nssUnitLabel: 'NSS Unit SD-68',
     skipToContent: 'Skip to main content',
     offlineBanner: 'You are offline. Previously opened pages remain available to read.',
     loading: 'Loading health information...',
@@ -29,10 +30,10 @@ export const uiTranslations = {
     home: 'Home',
 
     // Disease Selection Page
-    diseaseSelectionTitle: 'Select a Disease to Learn More',
+    diseaseSelectionTitle: 'Health Information & Disease Guide',
     diseaseSelectionSubtitle:
-      'Tap any card below to read simple information on causes, symptoms, tests, prevention, vaccination, and treatment.',
-    freeAccessNote: 'Always free. No sign-up or payment required.',
+      'Tap any disease below to read simple information on causes, symptoms, tests, prevention, vaccination, and treatment. Use the language buttons to read in English, हिंदी, or मराठी.',
+    freeAccessNote: 'NSS Unit SD-68 • Free • No Sign-Up Required',
 
     // Exact 6 section headings
     sections: {
@@ -60,7 +61,7 @@ export const uiTranslations = {
     referenceBasisLabel: 'Educational references',
     disclaimerHeading: 'Important Medical Disclaimer',
     disclaimerText:
-      'This website provides educational health information as part of an NSS social awareness initiative. It is not a substitute for professional medical advice, diagnosis or treatment. Always consult a qualified healthcare professional.',
+      'This website provides educational health information as part of an NSS Unit SD-68 social awareness initiative. It is not a substitute for professional medical advice, diagnosis or treatment. Always consult a qualified healthcare professional.',
     noSelfMedication:
       'Never self-medicate or change prescribed doses without consulting a qualified doctor or health worker.',
     quickTipHeading: 'Remember',
@@ -68,7 +69,7 @@ export const uiTranslations = {
     emergencyHelpline: 'India Medical Emergency Helpline: 108 / 112 • National Health Helpline: 104',
 
     // Footer
-    footerInitiative: 'An NSS (National Service Scheme) Social Awareness Initiative',
+    footerInitiative: 'An NSS Unit SD-68 (National Service Scheme) Social Awareness Initiative',
     footerPurpose: 'Designed for easy mobile reading on low-internet connections.',
     footerQrLink: 'Single QR Code & Printable PDF (For Volunteers)',
     footerSources:
@@ -110,7 +111,7 @@ export const uiTranslations = {
     // Error / 404
     notFoundTitle: 'Page Not Found',
     notFoundBody: 'The page you tried to open could not be found. Please choose a disease from the list below.',
-    goHome: 'Go to Language Selection',
+    goHome: 'Go to Home Page',
     goDiseases: 'View All 5 Diseases',
 
     // Error Boundary
@@ -121,7 +122,8 @@ export const uiTranslations = {
 
   hi: {
     siteTitle: 'एनएसएस स्वास्थ्य जागरूकता पोर्टल',
-    siteSubtitle: 'राष्ट्रीय सेवा योजना • सामुदायिक स्वास्थ्य शिक्षा',
+    siteSubtitle: 'एनएसएस यूनिट SD-68 • सामुदायिक स्वास्थ्य शिक्षा',
+    nssUnitLabel: 'एनएसएस यूनिट SD-68',
     skipToContent: 'मुख्य सामग्री पर जाएँ',
     offlineBanner: 'आप ऑफ़लाइन हैं। पहले खोले गए पेज अभी भी पढ़े जा सकते हैं।',
     loading: 'स्वास्थ्य जानकारी लोड हो रही है...',
@@ -149,10 +151,10 @@ export const uiTranslations = {
     home: 'होम',
 
     // Disease Selection Page
-    diseaseSelectionTitle: 'जानकारी के लिए बीमारी चुनें',
+    diseaseSelectionTitle: 'स्वास्थ्य जानकारी और रोग मार्गदर्शिका',
     diseaseSelectionSubtitle:
-      'कारण, लक्षण, जाँच, बचाव, टीकाकरण और इलाज की सरल जानकारी पढ़ने के लिए नीचे किसी भी कार्ड पर टैप करें।',
-    freeAccessNote: 'यह सेवा पूरी तरह निःशुल्क है। कोई रजिस्ट्रेशन या शुल्क नहीं।',
+      'कारण, लक्षण, जाँच, बचाव, टीकाकरण और इलाज की सरल जानकारी पढ़ने के लिए नीचे किसी भी बीमारी पर टैप करें। भाषा बदलने के लिए English, हिंदी या मराठी बटन दबाएँ।',
+    freeAccessNote: 'एनएसएस यूनिट SD-68 • निःशुल्क • कोई रजिस्ट्रेशन नहीं',
 
     // Exact 6 section headings
     sections: {
@@ -180,7 +182,7 @@ export const uiTranslations = {
     referenceBasisLabel: 'शैक्षणिक संदर्भ',
     disclaimerHeading: 'महत्वपूर्ण स्वास्थ्य सूचना',
     disclaimerText:
-      'यह वेबसाइट एनएसएस सामाजिक जागरूकता पहल के तहत केवल शैक्षणिक स्वास्थ्य जानकारी देती है। यह डॉक्टर की सलाह, जाँच या इलाज का विकल्प नहीं है। सही इलाज के लिए हमेशा योग्य डॉक्टर या स्वास्थ्य केंद्र से संपर्क करें।',
+      'यह वेबसाइट एनएसएस यूनिट SD-68 की सामाजिक जागरूकता पहल के तहत केवल शैक्षणिक स्वास्थ्य जानकारी देती है। यह डॉक्टर की सलाह, जाँच या इलाज का विकल्प नहीं है। सही इलाज के लिए हमेशा योग्य डॉक्टर या स्वास्थ्य केंद्र से संपर्क करें।',
     noSelfMedication:
       'बिना डॉक्टर या स्वास्थ्य कार्यकर्ता से पूछे कभी भी अपने मन से दवा न लें और न ही खुराक बदलें।',
     quickTipHeading: 'याद रखें',
@@ -188,7 +190,7 @@ export const uiTranslations = {
     emergencyHelpline: 'आपातकालीन एम्बुलेंस: 108 / 112 • राष्ट्रीय स्वास्थ्य हेल्पलाइन: 104',
 
     // Footer
-    footerInitiative: 'एनएसएस (राष्ट्रीय सेवा योजना) की एक सामाजिक जागरूकता पहल',
+    footerInitiative: 'एनएसएस यूनिट SD-68 (राष्ट्रीय सेवा योजना) की एक सामाजिक जागरूकता पहल',
     footerPurpose: 'धीमे इंटरनेट वाले मोबाइल फोन पर भी आसानी से पढ़ने के लिए बनाया गया।',
     footerQrLink: 'एकल QR कोड और प्रिंट करने योग्य PDF (स्वयंसेवकों के लिए)',
     footerSources:
@@ -230,7 +232,7 @@ export const uiTranslations = {
     // Error / 404
     notFoundTitle: 'पेज नहीं मिला',
     notFoundBody: 'आप जो पेज खोलना चाहते थे वह उपलब्ध नहीं है। कृपया नीचे दी गई सूची से बीमारी चुनें।',
-    goHome: 'भाषा चयन पर जाएँ',
+    goHome: 'मुख्य पेज पर जाएँ',
     goDiseases: 'सभी 5 बीमारियाँ देखें',
 
     // Error Boundary
@@ -241,7 +243,8 @@ export const uiTranslations = {
 
   mr: {
     siteTitle: 'एनएसएस आरोग्य जागरूकता पोर्टल',
-    siteSubtitle: 'राष्ट्रीय सेवा योजना • सामुदायिक आरोग्य शिक्षण',
+    siteSubtitle: 'एनएसएस युनिट SD-68 • सामुदायिक आरोग्य शिक्षण',
+    nssUnitLabel: 'एनएसएस युनिट SD-68',
     skipToContent: 'मुख्य माहितीवर जा',
     offlineBanner: 'तुम्ही ऑफलाइन आहात. आधी उघडलेली पाने तुम्ही अजूनही वाचू शकता.',
     loading: 'आरोग्य माहिती लोड होत आहे...',
@@ -269,10 +272,10 @@ export const uiTranslations = {
     home: 'मुख्यपृष्ठ',
 
     // Disease Selection Page
-    diseaseSelectionTitle: 'माहितीसाठी आजार निवडा',
+    diseaseSelectionTitle: 'आरोग्य माहिती आणि आजार मार्गदर्शिका',
     diseaseSelectionSubtitle:
-      'कारणे, लक्षणे, तपासण्या, प्रतिबंध, लसीकरण आणि उपचारांची सोपी माहिती वाचण्यासाठी खालील कोणत्याही कार्डावर टॅप करा.',
-    freeAccessNote: 'पूर्णपणे मोफत. नोंदणी किंवा कोणतेही शुल्क नाही.',
+      'कारणे, लक्षणे, तपासण्या, प्रतिबंध, लसीकरण आणि उपचारांची सोपी माहिती वाचण्यासाठी खालील कोणत्याही आजारावर टॅप करा. भाषा बदलण्यासाठी English, हिंदी किंवा मराठी बटण निवडा.',
+    freeAccessNote: 'एनएसएस युनिट SD-68 • मोफत • नोंदणी आवश्यक नाही',
 
     // Exact 6 section headings
     sections: {
@@ -300,7 +303,7 @@ export const uiTranslations = {
     referenceBasisLabel: 'शैक्षणिक संदर्भ',
     disclaimerHeading: 'महत्त्वाची वैद्यकीय सूचना',
     disclaimerText:
-      'ही वेबसाइट एनएसएस सामाजिक जागरूकता उपक्रमाचा भाग म्हणून केवळ शैक्षणिक आरोग्य माहिती देते. ती डॉक्टरचा सल्ला, निदान किंवा उपचारांना पर्याय नाही. नेहमी पात्र डॉक्टर किंवा आरोग्य केंद्राचा सल्ला घ्या.',
+      'ही वेबसाइट एनएसएस युनिट SD-68 च्या सामाजिक जागरूकता उपक्रमाचा भाग म्हणून केवळ शैक्षणिक आरोग्य माहिती देते. ती डॉक्टरचा सल्ला, निदान किंवा उपचारांना पर्याय नाही. नेहमी पात्र डॉक्टर किंवा आरोग्य केंद्राचा सल्ला घ्या.',
     noSelfMedication:
       'डॉक्टर किंवा आरोग्य कर्मचाऱ्यांना विचारल्याशिवाय स्वतःहून कोणतीही औषधे घेऊ नका किंवा मात्रा बदलू नका.',
     quickTipHeading: 'लक्षात ठेवा',
@@ -308,7 +311,7 @@ export const uiTranslations = {
     emergencyHelpline: 'तातडीची रुग्णवाहिका: 108 / 112 • राष्ट्रीय आरोग्य हेल्पलाइन: 104',
 
     // Footer
-    footerInitiative: 'एनएसएस (राष्ट्रीय सेवा योजना) यांचा सामाजिक जागरूकता उपक्रम',
+    footerInitiative: 'एनएसएस युनिट SD-68 (राष्ट्रीय सेवा योजना) यांचा सामाजिक जागरूकता उपक्रम',
     footerPurpose: 'कमी इंटरनेट वेगाच्या मोबाइल फोनवरही सहज वाचण्यासाठी तयार केले आहे.',
     footerQrLink: 'एकच QR कोड व प्रिंट करण्यायोग्य PDF (स्वयंसेवकांसाठी)',
     footerSources:
@@ -350,7 +353,7 @@ export const uiTranslations = {
     // Error / 404
     notFoundTitle: 'पान सापडले नाही',
     notFoundBody: 'तुम्ही शोधत असलेले पान सापडले नाही. कृपया खालील यादीतून आजार निवडा.',
-    goHome: 'भाषा निवडीकडे जा',
+    goHome: 'मुख्य पृष्ठावर जा',
     goDiseases: 'सर्व 5 आजार पहा',
 
     // Error Boundary
