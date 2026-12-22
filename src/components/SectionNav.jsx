@@ -4,7 +4,7 @@ export function SectionNav({ activeSection, labels, ariaLabel, onJump }) {
   return (
     <nav
       aria-label={ariaLabel}
-      className="no-print sticky top-[61px] z-30 -mx-4 border-b border-[#d9e4ef] bg-[#f4f7fa]/95 px-4 py-2.5 backdrop-blur-xs sm:top-[65px] sm:mx-0 sm:rounded-2xl sm:border sm:bg-white sm:px-3"
+      className="no-print sticky top-14 z-30 -mx-4 border-b border-[#d9e4ef] bg-[#f4f7fa]/95 px-4 py-2.5 backdrop-blur-xs sm:mx-0 sm:rounded-2xl sm:border sm:bg-white sm:px-3"
     >
       <div className="no-scrollbar flex gap-2 overflow-x-auto pb-0.5">
         {SECTION_ORDER.map((key, index) => {

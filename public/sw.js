@@ -1,8 +1,10 @@
-const CACHE_NAME = 'nss-health-v2';
+const CACHE_NAME = 'nss-health-v3';
 const APP_SHELL = [
   '/',
   '/index.html',
   '/manifest.webmanifest',
+  '/assets/ncrd-logo.jpg',
+  '/assets/nss-logo.jpg',
   '/icons/nss-emblem.svg',
   '/icons/icon-192.svg',
   '/icons/icon-512.svg'

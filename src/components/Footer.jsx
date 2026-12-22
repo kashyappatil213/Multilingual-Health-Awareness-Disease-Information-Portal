@@ -16,8 +16,34 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:justify-between">
-          <div className="max-w-2xl space-y-2">
-            <p className="text-base font-bold text-[#172536]">{t.footerInitiative}</p>
+          <div className="max-w-2xl space-y-2.5">
+            <div className="flex items-center gap-3">
+              <img
+                src="/assets/ncrd-logo.jpg"
+                alt="NCRD Logo"
+                className="h-10 w-10 shrink-0 object-contain"
+                width="40"
+                height="40"
+                loading="lazy"
+              />
+              <img
+                src="/assets/nss-logo.jpg"
+                alt="NSS Logo"
+                className="h-10 w-10 shrink-0 rounded-full object-contain"
+                width="40"
+                height="40"
+                loading="lazy"
+              />
+              <div className="min-w-0">
+                <p className="text-sm font-extrabold leading-tight text-[#084a85] sm:text-base">
+                  NCRD’s Sterling Institute of Pharmacy,
+                </p>
+                <p className="text-xs font-bold text-[#1c7c54] sm:text-sm">
+                  (NSS Unit SD-68) Nerul Navi Mumbai
+                </p>
+              </div>
+            </div>
+
             <p className="text-sm text-[#43586f]">{t.footerPurpose}</p>
             <p className="text-xs leading-relaxed text-[#5a6f85]">{t.footerSources}</p>
           </div>
@@ -32,7 +58,7 @@ export function Footer() {
         </div>
 
         <p className="mt-6 border-t border-[#e8eff6] pt-4 text-xs text-[#64788d]">
-          © {new Date().getFullYear()} {t.siteTitle} — {t.nssUnitLabel}.
+          © {new Date().getFullYear()} NCRD’s Sterling Institute of Pharmacy, (NSS Unit SD-68) Nerul Navi Mumbai.
         </p>
       </div>
     </footer>

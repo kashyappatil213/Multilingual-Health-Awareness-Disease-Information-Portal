@@ -26,10 +26,24 @@ export async function downloadQrPng(url, filename = 'NSS-Health-Portal-QR.png') 
   document.body.removeChild(link);
 }
 
-export async function downloadQrPdf(url, filename = 'NSS-Health-Portal-A4-Poster.pdf') {
-  const [{ jsPDF }, qrDataUrl] = await Promise.all([
+async function loadImageAsDataUrl(src) {
+  const response = await fetch(src);
+  if (!response.ok) return null;
+  const blob = await response.blob();
+  return new Promise((resolve) => {
+    const reader = new FileReader();
+    reader.onloadend = () => resolve(reader.result);
+    reader.onerror = () => resolve(null);
+    reader.readAsDataURL(blob);
+  });
+}
+
+export async function downloadQrPdf(url, filename = 'NSS-SD68-Health-Portal-A4-Poster.pdf') {
+  const [{ jsPDF }, qrDataUrl, ncrdLogo, nssLogo] = await Promise.all([
     import('jspdf'),
-    generateQrDataUrl(url, 1200)
+    generateQrDataUrl(url, 1200),
+    loadImageAsDataUrl('/assets/ncrd-logo.jpg').catch(() => null),
+    loadImageAsDataUrl('/assets/nss-logo.jpg').catch(() => null)
   ]);
 
   // Standard A4 portrait (210mm x 297mm)
@@ -46,24 +60,39 @@ export async function downloadQrPdf(url, filename = 'NSS-Health-Portal-A4-Poster
 
   // Header band
   doc.setFillColor(11, 94, 168);
-  doc.rect(12, 12, 186, 40, 'F');
+  doc.rect(12, 12, 186, 44, 'F');
+
+  // White backing boxes + logos (NCRD left, NSS right)
+  if (ncrdLogo) {
+    doc.setFillColor(255, 255, 255);
+    doc.roundedRect(17, 21, 26, 26, 2.5, 2.5, 'F');
+    doc.addImage(ncrdLogo, 'JPEG', 18.5, 22.5, 23, 23);
+  }
+  if (nssLogo) {
+    doc.setFillColor(255, 255, 255);
+    doc.roundedRect(167, 21, 26, 26, 13, 13, 'F');
+    doc.addImage(nssLogo, 'JPEG', 168.5, 22.5, 23, 23);
+  }
 
   doc.setTextColor(255, 255, 255);
   doc.setFont('helvetica', 'bold');
-  doc.setFontSize(22);
-  doc.text('NSS Health Awareness Portal', 105, 29, { align: 'center' });
+  doc.setFontSize(14.5);
+  doc.text("NCRD's Sterling Institute of Pharmacy,", 105, 26.5, { align: 'center' });
+
+  doc.setFontSize(12);
+  doc.text('(NSS Unit SD-68) Nerul Navi Mumbai', 105, 34, { align: 'center' });
 
   doc.setFont('helvetica', 'normal');
-  doc.setFontSize(12);
-  doc.text('NSS UNIT SD-68  |  National Service Scheme', 105, 39, { align: 'center' });
-  doc.setFontSize(10);
-  doc.text('Free  •  No Login Required  •  English  |  Hindi  |  Marathi', 105, 46, { align: 'center' });
+  doc.setFontSize(10.5);
+  doc.text('Health Awareness & Disease Information Portal', 105, 42.5, { align: 'center' });
+  doc.setFontSize(9.5);
+  doc.text('Free  •  No Login Required  •  English  |  Hindi  |  Marathi', 105, 49.5, { align: 'center' });
 
   // Call to action
   doc.setTextColor(23, 37, 54);
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(18);
-  doc.text('Scan Here for Free Health Information', 105, 68, { align: 'center' });
+  doc.text('Scan Here for Free Health Information', 105, 70, { align: 'center' });
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(11.5);
@@ -116,7 +145,7 @@ export async function downloadQrPdf(url, filename = 'NSS-Health-Portal-A4-Poster
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(8.8);
   doc.text(
-    'NSS Unit SD-68  •  Educational information only — not a substitute for professional medical advice.',
+    "NCRD's Sterling Institute of Pharmacy, (NSS Unit SD-68) Nerul Navi Mumbai • Educational use only.",
     105,
     266,
     { align: 'center' }

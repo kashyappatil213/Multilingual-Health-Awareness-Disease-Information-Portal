@@ -61,7 +61,7 @@ export const uiTranslations = {
     referenceBasisLabel: 'Educational references',
     disclaimerHeading: 'Important Medical Disclaimer',
     disclaimerText:
-      'This website provides educational health information as part of an NSS Unit SD-68 social awareness initiative. It is not a substitute for professional medical advice, diagnosis or treatment. Always consult a qualified healthcare professional.',
+      'This website provides educational health information as part of a social awareness initiative by NCRD’s Sterling Institute of Pharmacy, (NSS Unit SD-68) Nerul Navi Mumbai. It is not a substitute for professional medical advice, diagnosis or treatment. Always consult a qualified healthcare professional.',
     noSelfMedication:
       'Never self-medicate or change prescribed doses without consulting a qualified doctor or health worker.',
     quickTipHeading: 'Remember',
@@ -182,7 +182,7 @@ export const uiTranslations = {
     referenceBasisLabel: 'शैक्षणिक संदर्भ',
     disclaimerHeading: 'महत्वपूर्ण स्वास्थ्य सूचना',
     disclaimerText:
-      'यह वेबसाइट एनएसएस यूनिट SD-68 की सामाजिक जागरूकता पहल के तहत केवल शैक्षणिक स्वास्थ्य जानकारी देती है। यह डॉक्टर की सलाह, जाँच या इलाज का विकल्प नहीं है। सही इलाज के लिए हमेशा योग्य डॉक्टर या स्वास्थ्य केंद्र से संपर्क करें।',
+      'यह वेबसाइट NCRD’s Sterling Institute of Pharmacy, (NSS Unit SD-68) Nerul Navi Mumbai की सामाजिक जागरूकता पहल के तहत केवल शैक्षणिक स्वास्थ्य जानकारी देती है। यह डॉक्टर की सलाह, जाँच या इलाज का विकल्प नहीं है। सही इलाज के लिए हमेशा योग्य डॉक्टर या स्वास्थ्य केंद्र से संपर्क करें।',
     noSelfMedication:
       'बिना डॉक्टर या स्वास्थ्य कार्यकर्ता से पूछे कभी भी अपने मन से दवा न लें और न ही खुराक बदलें।',
     quickTipHeading: 'याद रखें',
@@ -303,7 +303,7 @@ export const uiTranslations = {
     referenceBasisLabel: 'शैक्षणिक संदर्भ',
     disclaimerHeading: 'महत्त्वाची वैद्यकीय सूचना',
     disclaimerText:
-      'ही वेबसाइट एनएसएस युनिट SD-68 च्या सामाजिक जागरूकता उपक्रमाचा भाग म्हणून केवळ शैक्षणिक आरोग्य माहिती देते. ती डॉक्टरचा सल्ला, निदान किंवा उपचारांना पर्याय नाही. नेहमी पात्र डॉक्टर किंवा आरोग्य केंद्राचा सल्ला घ्या.',
+      'ही वेबसाइट NCRD’s Sterling Institute of Pharmacy, (NSS Unit SD-68) Nerul Navi Mumbai च्या सामाजिक जागरूकता उपक्रमाचा भाग म्हणून केवळ शैक्षणिक आरोग्य माहिती देते. ती डॉक्टरचा सल्ला, निदान किंवा उपचारांना पर्याय नाही. नेहमी पात्र डॉक्टर किंवा आरोग्य केंद्राचा सल्ला घ्या.',
     noSelfMedication:
       'डॉक्टर किंवा आरोग्य कर्मचाऱ्यांना विचारल्याशिवाय स्वतःहून कोणतीही औषधे घेऊ नका किंवा मात्रा बदलू नका.',
     quickTipHeading: 'लक्षात ठेवा',
